@@ -1,0 +1,35 @@
+=# Horizon Bank Customer Support & Security Policies
+
+## 1. Failed UPI Transactions
+- If money is debited for a failed UPI transaction, it is typically reversed automatically within T+1 business days.
+- If the amount is not credited back after T+1 business days, the customer can register a complaint with the UTR (transaction reference number), date, and amount.
+- Pending UPI transactions showing "Processing" may take up to 24 hours to reach a final status (Success or Failed).
+
+## 2. Failed ATM Withdrawals
+- If cash is not dispensed at an ATM but the account is debited, the amount is generally reversed within T+5 business days.
+- Customers should note the ATM ID, date, time, and debited amount before registering a complaint.
+
+## 3. Fraud & Unauthorized Transactions
+- Any unauthorized transaction, phishing incident, or suspected account takeover is classified as CRITICAL priority.
+- Customers should report unauthorized transactions immediately (typically within 3 days) to qualify for zero-liability protection as per bank policy.
+- All fraud, unauthorized transactions, or disputed amounts above ₹10,000 must be escalated directly to a human banking employee for urgent investigation.
+
+## 4. Security & Privacy Rules
+- Horizon Bank staff and AI assistants will NEVER ask for OTPs, ATM PINs, CVV numbers, net banking passwords, or full card numbers.
+- If a customer mentions sharing an OTP or PIN with a third party, treat it as CRITICAL fraud and escalate immediately.
+- Customer complaint details and ticket histories are strictly confidential and accessible only via verified Ticket ID or authorized bank staff login.
+
+## 5. Credit Card Late Fees & Charges
+- A late payment fee applies if the minimum amount due is not paid on or before the payment due date.
+- First-time late fee waiver requests may be considered if the customer has no missed payments in the previous 12 months.
+- Customers wishing to request a waiver can register a complaint under the Credit Card category.
+
+## 6. KYC Updates
+- KYC (Know Your Customer) updates can be completed online through the bank portal or at any branch.
+- Accepted documents include a valid Aadhaar card and PAN card, along with recent address proof if the address has changed.
+- Standard KYC verification usually takes 2 to 3 business days after submission.
+
+## 7. Account Closure
+- Customers can request account closure at their home branch by submitting a signed account closure form.
+- All pending dues, EMIs, and linked auto-debits should be cleared before closing the account.
+- Account closure requests are usually processed within 3 to 5 business days after verification.
